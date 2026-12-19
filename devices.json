@@ -1,0 +1,658 @@
+{
+ "_meta": {
+  "note": "Policy-based data compiled from memory + news checks. Entries with verify=true are lower confidence. Confirm against OEM policy pages.",
+  "updated": "2026-12-19",
+  "newest_released_android": 17,
+  "newest_released_oneui": "9",
+  "oneui_by_android": {
+   "11": "3",
+   "12": "4",
+   "13": "5",
+   "14": "6",
+   "15": "7",
+   "16": "8",
+   "17": "9"
+  },
+  "oneui_note": "One UI 8.5 also exists (Android 16 base, newer Galaxy devices only); not modeled yet."
+ },
+ "devices": [
+  {
+   "match": "SM-S942",
+   "name": "Galaxy S26",
+   "oem": "samsung",
+   "launch_android": 16,
+   "os_updates": 7,
+   "verify": true
+  },
+  {
+   "match": "SM-S947",
+   "name": "Galaxy S26+",
+   "oem": "samsung",
+   "launch_android": 16,
+   "os_updates": 7,
+   "verify": true
+  },
+  {
+   "match": "SM-S948",
+   "name": "Galaxy S26 Ultra",
+   "oem": "samsung",
+   "launch_android": 16,
+   "os_updates": 7,
+   "verify": true
+  },
+  {
+   "match": "SM-S931",
+   "name": "Galaxy S25",
+   "oem": "samsung",
+   "launch_android": 15,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-S936",
+   "name": "Galaxy S25+",
+   "oem": "samsung",
+   "launch_android": 15,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-S938",
+   "name": "Galaxy S25 Ultra",
+   "oem": "samsung",
+   "launch_android": 15,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-S937",
+   "name": "Galaxy S25 Edge",
+   "oem": "samsung",
+   "launch_android": 15,
+   "os_updates": 7,
+   "verify": true
+  },
+  {
+   "match": "SM-S731",
+   "name": "Galaxy S25 FE",
+   "oem": "samsung",
+   "launch_android": 16,
+   "os_updates": 7,
+   "verify": true
+  },
+  {
+   "match": "SM-S921",
+   "name": "Galaxy S24",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-S926",
+   "name": "Galaxy S24+",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-S928",
+   "name": "Galaxy S24 Ultra",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-S721",
+   "name": "Galaxy S24 FE",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-S911",
+   "name": "Galaxy S23",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-S916",
+   "name": "Galaxy S23+",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-S918",
+   "name": "Galaxy S23 Ultra",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-S711",
+   "name": "Galaxy S23 FE",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-S901",
+   "name": "Galaxy S22",
+   "oem": "samsung",
+   "launch_android": 12,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-S906",
+   "name": "Galaxy S22+",
+   "oem": "samsung",
+   "launch_android": 12,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-S908",
+   "name": "Galaxy S22 Ultra",
+   "oem": "samsung",
+   "launch_android": 12,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-G991",
+   "name": "Galaxy S21",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-G996",
+   "name": "Galaxy S21+",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-G998",
+   "name": "Galaxy S21 Ultra",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-G990",
+   "name": "Galaxy S21 FE",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-G98",
+   "name": "Galaxy S20 series",
+   "oem": "samsung",
+   "launch_android": 10,
+   "os_updates": 3
+  },
+  {
+   "match": "SM-G78",
+   "name": "Galaxy S20 FE",
+   "oem": "samsung",
+   "launch_android": 10,
+   "os_updates": 3
+  },
+  {
+   "match": "SM-F966",
+   "name": "Galaxy Z Fold7",
+   "oem": "samsung",
+   "launch_android": 16,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-F766",
+   "name": "Galaxy Z Flip7",
+   "oem": "samsung",
+   "launch_android": 16,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-F761",
+   "name": "Galaxy Z Flip7 FE",
+   "oem": "samsung",
+   "launch_android": 16,
+   "os_updates": 7,
+   "verify": true
+  },
+  {
+   "match": "SM-F956",
+   "name": "Galaxy Z Fold6",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-F741",
+   "name": "Galaxy Z Flip6",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 7
+  },
+  {
+   "match": "SM-F946",
+   "name": "Galaxy Z Fold5",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-F731",
+   "name": "Galaxy Z Flip5",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-F936",
+   "name": "Galaxy Z Fold4",
+   "oem": "samsung",
+   "launch_android": 12,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-F721",
+   "name": "Galaxy Z Flip4",
+   "oem": "samsung",
+   "launch_android": 12,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-F926",
+   "name": "Galaxy Z Fold3",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-F711",
+   "name": "Galaxy Z Flip3",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A566",
+   "name": "Galaxy A56 5G",
+   "oem": "samsung",
+   "launch_android": 15,
+   "os_updates": 6
+  },
+  {
+   "match": "SM-A366",
+   "name": "Galaxy A36 5G",
+   "oem": "samsung",
+   "launch_android": 15,
+   "os_updates": 6
+  },
+  {
+   "match": "SM-A266",
+   "name": "Galaxy A26 5G",
+   "oem": "samsung",
+   "launch_android": 15,
+   "os_updates": 6
+  },
+  {
+   "match": "SM-A176",
+   "name": "Galaxy A17 5G",
+   "oem": "samsung",
+   "launch_android": 15,
+   "os_updates": 6,
+   "verify": true
+  },
+  {
+   "match": "SM-A175",
+   "name": "Galaxy A17",
+   "oem": "samsung",
+   "launch_android": 15,
+   "os_updates": 6,
+   "verify": true
+  },
+  {
+   "match": "SM-A166",
+   "name": "Galaxy A16 5G",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 6
+  },
+  {
+   "match": "SM-A165",
+   "name": "Galaxy A16",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 6
+  },
+  {
+   "match": "SM-A066",
+   "name": "Galaxy A06 5G",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 4,
+   "verify": true
+  },
+  {
+   "match": "SM-A065",
+   "name": "Galaxy A06",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 4,
+   "verify": true
+  },
+  {
+   "match": "SM-A556",
+   "name": "Galaxy A55 5G",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A356",
+   "name": "Galaxy A35 5G",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A256",
+   "name": "Galaxy A25 5G",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A156",
+   "name": "Galaxy A15 5G",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A155",
+   "name": "Galaxy A15",
+   "oem": "samsung",
+   "launch_android": 14,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A546",
+   "name": "Galaxy A54 5G",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A346",
+   "name": "Galaxy A34 5G",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A245",
+   "name": "Galaxy A24",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 2,
+   "verify": true
+  },
+  {
+   "match": "SM-A146",
+   "name": "Galaxy A14 5G",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 2,
+   "verify": true
+  },
+  {
+   "match": "SM-A145",
+   "name": "Galaxy A14",
+   "oem": "samsung",
+   "launch_android": 13,
+   "os_updates": 2,
+   "verify": true
+  },
+  {
+   "match": "SM-A536",
+   "name": "Galaxy A53 5G",
+   "oem": "samsung",
+   "launch_android": 12,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A336",
+   "name": "Galaxy A33 5G",
+   "oem": "samsung",
+   "launch_android": 12,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A736",
+   "name": "Galaxy A73 5G",
+   "oem": "samsung",
+   "launch_android": 12,
+   "os_updates": 4
+  },
+  {
+   "match": "SM-A525",
+   "name": "Galaxy A52",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 3
+  },
+  {
+   "match": "SM-A526",
+   "name": "Galaxy A52 5G",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 3
+  },
+  {
+   "match": "SM-A725",
+   "name": "Galaxy A72",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 3
+  },
+  {
+   "match": "SM-A326",
+   "name": "Galaxy A32 5G",
+   "oem": "samsung",
+   "launch_android": 11,
+   "os_updates": 2,
+   "verify": true
+  },
+  {
+   "match": "Pixel 10a",
+   "name": "Pixel 10a",
+   "oem": "google",
+   "launch_android": 16,
+   "os_updates": 7,
+   "verify": true
+  },
+  {
+   "match": "Pixel 10",
+   "name": "Pixel 10 series",
+   "oem": "google",
+   "launch_android": 16,
+   "os_updates": 7
+  },
+  {
+   "match": "Pixel 9a",
+   "name": "Pixel 9a",
+   "oem": "google",
+   "launch_android": 15,
+   "os_updates": 7
+  },
+  {
+   "match": "Pixel 9",
+   "name": "Pixel 9 series",
+   "oem": "google",
+   "launch_android": 14,
+   "os_updates": 7
+  },
+  {
+   "match": "Pixel 8a",
+   "name": "Pixel 8a",
+   "oem": "google",
+   "launch_android": 14,
+   "os_updates": 7
+  },
+  {
+   "match": "Pixel 8",
+   "name": "Pixel 8 series",
+   "oem": "google",
+   "launch_android": 14,
+   "os_updates": 7
+  },
+  {
+   "match": "Pixel Fold",
+   "name": "Pixel Fold",
+   "oem": "google",
+   "launch_android": 13,
+   "os_updates": 3
+  },
+  {
+   "match": "Pixel Tablet",
+   "name": "Pixel Tablet",
+   "oem": "google",
+   "launch_android": 13,
+   "os_updates": 3,
+   "verify": true
+  },
+  {
+   "match": "Pixel 7a",
+   "name": "Pixel 7a",
+   "oem": "google",
+   "launch_android": 13,
+   "os_updates": 3
+  },
+  {
+   "match": "Pixel 7",
+   "name": "Pixel 7 series",
+   "oem": "google",
+   "launch_android": 13,
+   "os_updates": 3
+  },
+  {
+   "match": "Pixel 6a",
+   "name": "Pixel 6a",
+   "oem": "google",
+   "launch_android": 12,
+   "os_updates": 3
+  },
+  {
+   "match": "Pixel 6",
+   "name": "Pixel 6 series",
+   "oem": "google",
+   "launch_android": 12,
+   "os_updates": 3
+  },
+  {
+   "match": "Pixel 5",
+   "name": "Pixel 5",
+   "oem": "google",
+   "launch_android": 11,
+   "os_updates": 3,
+   "verify": true
+  },
+  {
+   "match": "Pixel 4a",
+   "name": "Pixel 4a",
+   "oem": "google",
+   "launch_android": 10,
+   "os_updates": 3,
+   "verify": true
+  },
+  {
+   "match": "CPH2655",
+   "name": "OnePlus 13",
+   "oem": "oneplus",
+   "launch_android": 15,
+   "os_updates": 4,
+   "verify": true
+  },
+  {
+   "match": "CPH2573",
+   "name": "OnePlus 12",
+   "oem": "oneplus",
+   "launch_android": 14,
+   "os_updates": 4,
+   "verify": true
+  },
+  {
+   "match": "CPH2581",
+   "name": "OnePlus 12",
+   "oem": "oneplus",
+   "launch_android": 14,
+   "os_updates": 4,
+   "verify": true
+  },
+  {
+   "match": "CPH2583",
+   "name": "OnePlus 12",
+   "oem": "oneplus",
+   "launch_android": 14,
+   "os_updates": 4,
+   "verify": true
+  },
+  {
+   "match": "CPH2447",
+   "name": "OnePlus 11",
+   "oem": "oneplus",
+   "launch_android": 13,
+   "os_updates": 4,
+   "verify": true
+  },
+  {
+   "match": "CPH2449",
+   "name": "OnePlus 11",
+   "oem": "oneplus",
+   "launch_android": 13,
+   "os_updates": 4,
+   "verify": true
+  },
+  {
+   "match": "CPH2451",
+   "name": "OnePlus 11",
+   "oem": "oneplus",
+   "launch_android": 13,
+   "os_updates": 4,
+   "verify": true
+  },
+  {
+   "match": "A024",
+   "name": "Nothing Phone (3)",
+   "oem": "nothing",
+   "launch_android": 15,
+   "os_updates": 5,
+   "verify": true
+  },
+  {
+   "match": "A142",
+   "name": "Nothing Phone (2a)",
+   "oem": "nothing",
+   "launch_android": 14,
+   "os_updates": 3,
+   "verify": true
+  },
+  {
+   "match": "A065",
+   "name": "Nothing Phone (2)",
+   "oem": "nothing",
+   "launch_android": 13,
+   "os_updates": 3,
+   "verify": true
+  },
+  {
+   "match": "A063",
+   "name": "Nothing Phone (1)",
+   "oem": "nothing",
+   "launch_android": 12,
+   "os_updates": 3,
+   "verify": true
+  }
+ ]
+}
